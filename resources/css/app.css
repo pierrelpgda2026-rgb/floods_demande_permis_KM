@@ -8,3 +8,9 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+/* Maintient les panes et contrôles Leaflet sous la barre de navigation. */
+.leaflet-container {
+    position: relative;
+    z-index: 0;
+}

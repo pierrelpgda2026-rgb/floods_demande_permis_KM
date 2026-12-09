@@ -109,9 +109,8 @@
 <script>
     // Charger la carte en aperçu
     const map = L.map('map').setView([14.79, -17.32], 13);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; OpenStreetMap contributors'
-    }).addTo(map);
+    @include('partials.fonds-carte')
+    ajouterFondsCarte(map);
 
     // Charger quartiers
     fetch('/api/quartiers')

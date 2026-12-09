@@ -108,9 +108,8 @@
     const positionInitiale = [Number(latInput.value), Number(lngInput.value)];
     const carteEdition = L.map('carte-edition').setView(positionInitiale, 16);
 
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; OpenStreetMap contributors'
-    }).addTo(carteEdition);
+    @include('partials.fonds-carte')
+    ajouterFondsCarte(carteEdition);
 
     const marqueur = L.marker(positionInitiale, { draggable: true }).addTo(carteEdition);
 

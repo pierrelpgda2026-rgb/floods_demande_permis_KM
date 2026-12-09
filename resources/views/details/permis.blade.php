@@ -180,9 +180,8 @@
     const parcelle = @json($geojson);
     const carteParcelle = L.map('carte-parcelle');
 
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; OpenStreetMap contributors',
-    }).addTo(carteParcelle);
+    @include('partials.fonds-carte')
+    ajouterFondsCarte(carteParcelle);
 
     if (parcelle) {
         const coucheParcelle = L.geoJSON(parcelle, {
